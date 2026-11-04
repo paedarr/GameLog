@@ -25,10 +25,10 @@ then
 export IGDB_ACCESS_TOKEN='your-access-token'
 ```
 
-then pass mongo DB url
+then pass mongo DB url (use LOGIN.txt if you are pr)
 
 ```
-export MONGODB_URI="mongodb+srv://USERNAME:PASSWORD@cluster0.xxxxx.mongodb.net/users"
+export MONGODB_URI="mongodb+srv://NEW_USERNAME:NEW_PASSWORD@YOUR-REAL-HOST.mongodb.net/users"
 ```
 
 then run the program
