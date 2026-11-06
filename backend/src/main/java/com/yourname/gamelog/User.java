@@ -5,6 +5,9 @@ import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.time.Instant;
 
+// logic here is incorrect, adjust
+// opening bug to track this mongo DB issue on git
+
 @Document(collection = "users")
 public class User {
 
